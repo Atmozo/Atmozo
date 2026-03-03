@@ -1,4 +1,4 @@
-                                              ⚡Precision in Testing, Perfection in Delivery.
+        ⚡Intermediate QA Automation Engineer | 2.5 Years Exp | Selenium • Java • API Testing •  CI/CD Enthusiast.
 - 🌱 I’m currently Upgrading to DEVSECOPS.
 
  
