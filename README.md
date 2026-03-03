@@ -1,5 +1,5 @@
                                               ⚡Precision in Testing, Perfection in Delivery.
-- 🌱 I’m currently learning NextJS.
+- 🌱 I’m currently Upgrading to DEVSECOPS.
 
  
 - 💬 Working on Java,Selenium,Appium,Node.JS, Typescript, React, Docker, Jenkins
